@@ -365,7 +365,7 @@ Inngest listens to Clerk webhook events to keep MongoDB's `User` collection in s
 
 ### 4. 🔐 Clerk Auth & Role Management
 
-**Clerk** handles all authentication. The backend uses `@clerk/express`.
+**Clerk** handles all authentication. The backend uses `@clerk/express` .
 
 #### Attaching auth to every request
 
